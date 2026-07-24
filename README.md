@@ -154,3 +154,14 @@ Through this project, I gained hands-on experience with:
 - Documenting network configurations
 
 This project strengthened my understanding of how network design decisions impact cybersecurity and access control.
+## Skills Demonstrated
+
+- Network segmentation using VLANs
+- Cisco IOS configuration
+- Switch port configuration
+- 802.1Q trunking
+- Router-on-a-stick inter-VLAN routing
+- Access Control List (ACL) implementation
+- Network troubleshooting and validation
+- Security documentation
+- Technical project documentation
